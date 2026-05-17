@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "method-of-a-sort/1.0.0": {
+        "runtime": {
+          "method-of-a-sort.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "method-of-a-sort/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
